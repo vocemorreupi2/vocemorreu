@@ -1,0 +1,102 @@
+html, body{
+    margin: 0;
+    height: 100%;
+}
+
+body{
+
+    margin: 0;
+    padding: 0;
+
+    height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background-image: url("background.png");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    background-position: center;
+
+    overflow: hidden;
+}
+
+.container{
+
+    gap: 5px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+h1{
+
+    font-size: 80px;
+    color: white;
+    text-align: center; 
+    margin-top: 10%;
+    margin-bottom: 10px;
+
+    font-family: 'League Spartan', sans-serif;
+    
+}
+
+p{
+
+    font-size: 30px;
+    color: white;
+
+    margin: 0%;
+    text-align: center;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.seta{
+
+    color: white;
+
+    font-size: 50px;
+
+    margin-top: -10px;
+
+    animation: flutuar 1s infinite alternate;
+}
+
+@keyframes flutuar{
+
+    from{
+
+        transform: translateY(0px);
+    }
+
+    to{
+
+        transform: translateY(10px);
+    }
+}
+.link img{
+
+    width: 400px;
+
+    cursor: pointer;
+
+    transition: 1s;
+
+    margin-bottom: -10px;
+}
+
+.link img:hover{
+
+    transform: scale(1.05);
+}
+
+.link{
+
+    margin-bottom: 8px;
+    margin-top: 10%;
+
+}

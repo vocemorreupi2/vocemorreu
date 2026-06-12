@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;700&family=Montserrat:wght@500&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="quiz.css">
+   
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ 
+    <title>Quiz</title>
+</head>
+
+<body>
+
+    <div class="popup" id="popupQuiz">
+        <div class="popup-content popup-menor">
+            <button class="fechar" onclick="fecharPopup()">×</button>
+
+            <h2>Realize o quiz para descobrir seu personagem</h2>
+
+            <p>O quiz será aberto em uma nova aba.</p>
+
+            <a 
+                class="botao-quiz"
+                href="https://quizcabin.com/quizzes/qCufYMt0GH"
+                target="_blank">
+                Abrir quiz
+            </a>
+        </div>
+    </div>
+
+    <div class="box">
+        <div class="container">
+
+            <a href="Helena.html"> Ελένη Helena </a>
+            <a href="Thaddeus.html"> Θαδδαίος Thaddeus </a>
+            <a href="Andreas.html"> Ανδρέας Andreas </a>
+
+            <a href="Hanut.html"> 𓉔 𓄿 𓈖 𓅱 𓏏 Hanut </a>
+            <a href="Intef.html"> 𓇋 𓈖 𓏏 𓇋 𓆑 Intef </a>
+            <a href="Ramose.html"> 𓂋 𓄿 𓅓 𓅱 𓋴 𓇋 Ramose </a>
+
+            <a href="Amestris.html"> آمستریس Amestris</a>
+            <a href="Darius.html"> داریوش Darius</a>
+            <a href="Javid.html"> جاوید Javid </a>
+
+        </div>
+    </div>
+
+    <script>
+        function fecharPopup() {
+            document.getElementById("popupQuiz").style.display = "none";
+        }
+    </script>
+
+</body>
+</html>
